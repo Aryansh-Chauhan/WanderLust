@@ -1,0 +1,23 @@
+<% layout("/layouts/boilerplate.ejs") -%>
+</head>
+<body>
+    <form method="POST"  action="/listing"  novalidate class="needs-validation" enctype="multipart/form-data">
+    <div>
+    <input name="listing[title]",  placeholder="Enter title" , type="text" required>
+    <div class="invalid-feedback"> Fill out this field</div>
+    </div>
+    <br><br>
+    <input name="listing[description]", placeholder="Enter description" ,type="text" required>
+    <br><br>
+    <input name="listing[image]", type="file" >
+    <br><br>
+    <input name="listing[price]", placeholder="Enter price"  required>
+    <br><br>
+    <input name="listing[location]", placeholder="Enter location" ,type="text" required>
+    <br><br>
+    <input name="listing[country]", placeholder="Enter country" , type="text" required>
+    <br><br>
+    <button>ADD LISTING</button>
+    </form>
+</body>
+</html>

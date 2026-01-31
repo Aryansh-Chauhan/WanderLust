@@ -1,0 +1,120 @@
+.navbar {
+    height : 5rem;
+    background-color: white ;
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link{
+    color: #222222 !important;
+
+}
+
+.f-info-links a{
+    text-decoration: none;
+    color: #222222;
+}
+.f-info-links a:hover{
+    text-decoration: underline;   
+}
+
+.f-info {
+    
+    height: 8rem;
+    background-color: #ebebeb;
+    display : flex;  /* one line */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;  
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+ /* cards */
+.card-listing {
+    border: none !important;
+    margin-bottom: 2rem;
+    
+    
+}
+.card-body{
+    padding: 0 !important;
+    
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width :100% !important;
+    object-fit: cover !important;
+}
+
+.card-text p{
+    font-weight: 400;
+}
+
+.show-img{
+  width: 250px;
+  height: 250px;
+
+}
+/* remove default anchor styling */
+.listing-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* main card */
+.listing-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: transform 0.2s ease;
+}
+
+/* hover effect like Airbnb */
+.listing-card:hover {
+  transform: scale(1.02);
+}
+
+/* image styling */
+.listing-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+/* text section */
+.listing-info {
+  padding-left: 4px;
+}
+
+.listing-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.listing-price {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0;
+}
+
+
+
+

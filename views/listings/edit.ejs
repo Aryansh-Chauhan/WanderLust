@@ -1,0 +1,24 @@
+<% layout("/layouts/boilerplate.ejs") -%>
+</head>
+<body>
+    <form method="POST" action="/listing/<%=listing._id%>?_method=PUT" enctype="multipart/form-data">
+    <input name="listing[title]",  value="<%=listing.title%>" , type="text">
+    <br><br>
+    <input name="listing[description]", value="<%=listing.description%>" ,type="text">
+    <br><br>
+    <div class="mb-3">
+        original listing <br>
+        <img src="<%= listing.image.url%>">
+    </div>
+    <input name="listing[image]",  type="file">
+    <br><br>
+    <input name="listing[price]", value="<%=listing.price%>" , type="number">
+    <br><br>
+    <input name="listing[location]", value="<%=listing.location%>" ,type="text">
+    <br><br>
+    <input name="listing[country]", value="<%=listing.country%>" , type="text">
+    <br><br>
+    <button>UPDATE LI STING</button>
+    </form>
+    
+</body>
