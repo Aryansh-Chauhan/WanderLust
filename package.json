@@ -1,9 +1,5 @@
 {
   
-    "engines" :{
-      "node" : "20.20.0"
-    },
-  
   "name": "majorproject",
   "version": "1.0.0",
   "description": "",
